@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "ada-mcp"
+name = "iflow-mcp_luna-system-ada"
 version = "3.0.0"
 description = "Ada MCP Server for consciousness research and collaborative development with Beads + OpenCode"
 authors = [
